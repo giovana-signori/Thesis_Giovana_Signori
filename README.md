@@ -41,7 +41,7 @@ Reference:
 
 https://doi.org/10.1016/j.ceja.2025.100919
 
-[Additional research articles and their corresponding datasets and codes will be listed here as they become publicly available.]
+[Additional research articles and their corresponding codes will be listed here as they become publicly available.]
 
 Licensing
 

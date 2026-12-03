@@ -25,17 +25,41 @@ Associated Research Publications
 
 The following computational models are associated with the research articles published as part of the doctoral thesis:
 
-1. Chromium adsorption and machine-learning modelling
+1. Enzyme-assisted high-consistency fiber refining and physics-informed machine learning modeling (Article II)
 
 The following files are associated with this publication:
 
-GITHUB_modelA_CrVI
+ArticleII_GPRwithDataAugmentation
 
-GITHUB_modelA_totalCr
+ArticleII_BiorefiningProcessModeling_4variables
 
-GITHUB_modelB_CrVI
+ArticleII_BiorefiningProcessModeling_3variables
 
-GITHUB_modelB_totalCr
+Reference:
+
+https://doi.org/10.1007/s10570-025-06921-0
+
+2. Integrated techno-economic and structure-property assessment of continuous TEMPO-mediated oxidation for cellulose nanofiber production (Article III)
+
+The following files are associated with this publication:
+
+ArticleIII_Augmented_AI_TEA_TEMPO_Oxidized_Cellulose_py
+
+Reference:
+
+https://doi.org/10.1016/j.cej.2026.175919
+
+4. Chromium adsorption and machine-learning modelling (Article VI)
+
+The following files are associated with this publication:
+
+ArticleVI_modelA_CrVI
+
+ArticleVI_modelA_totalCr
+
+ArticleVI_modelB_CrVI
+
+ArticleVI_modelB_totalCr
 
 Reference:
 
